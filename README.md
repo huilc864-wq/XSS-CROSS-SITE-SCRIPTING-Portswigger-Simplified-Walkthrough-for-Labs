@@ -1,0 +1,2 @@
+# XSS-CROSS-SITE-SCRIPTING-Portswigger-Simplified-Walkthrough-for-Labs
+A beginner-friendly collection of simplified PortSwigger Web Security Academy XSS lab walkthroughs. Covers reflected, stored, and DOM-based XSS, common sources and sinks, HTML and JavaScript contexts, attribute breakout, filtering, and practical testing techniques. Includes clear explanations, lab-specific concepts, and essential payload examples.
